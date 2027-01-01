@@ -1,0 +1,7 @@
+{
+  "database": { "module": "mcp_servers.database" },
+  "crm": { "module": "mcp_servers.crm" },
+  "sheets": { "module": "mcp_servers.sheets" },
+  "slack": { "module": "mcp_servers.slack" },
+  "analytics": { "module": "mcp_servers.analytics" }
+}
